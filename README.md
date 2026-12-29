@@ -3,6 +3,7 @@ An unofficial, feature-rich companion app for boAt Hearables, designed to give y
 Enjoy an ad-free experience with advanced customization, battery monitoring, expanded controls, and AI-powered real-time translation.
 
 ✨ Features
+
 100% Ad-Free: Enjoy a clean experience without annoying advertisements.
 Advanced Battery Tracking: Monitor left earbud, right earbud, and charging case battery levels.
 Unlocked Features: Access additional and hidden functionality where supported by your earbuds.
